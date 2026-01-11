@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Books from JSON</title>
+    <script>
+        // Data JSON dimasukkan terus dalam skrip
+        const books = [
+            {
+                "title": "The Great Gatsby",
+                "author": "F. Scott Fitzgerald",
+                "publicationYear": 1925,
+                "genres": ["Fiction", "Classics"]
+            },
+            {
+                "title": "To Kill a Mockingbird",
+                "author": "Harper Lee",
+                "publicationYear": 1960,
+                "genres": ["Fiction", "Coming-of-Age"]
+            }
+        ];
+
+        // (a) Title buku pertama
+        console.log("Title of first book:", books[0].title);
+
+        // (b) Author buku kedua
+        console.log("Author of second book:", books[1].author);
+
+        // (c) Genres semua buku
+        console.log("Genres of all books:");
+        books.forEach((book, index) => {
+            console.log(`Book ${index + 1}:`, book.genres);
+        });
+    </script>
+</head>
+<body>
+    <h2>Open browser console to see output</h2>
+</body>
+</html>
